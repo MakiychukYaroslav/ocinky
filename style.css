@@ -51,7 +51,7 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 .nav .who { color: var(--muted); }
 .nav .linkbtn { background: none; border: 0; padding: 6px 2px; color: #1D4AA8; font-weight: 600; cursor: pointer; }
 
-.app { padding: 24px 20px 48px; max-width: 1400px; margin: 0 auto; }
+.app { width: 100%; padding: 24px clamp(12px, 2.5vw, 40px) 48px; }
 .narrow { max-width: 440px; margin: 0 auto; }
 .mid { max-width: 760px; margin: 0 auto; }
 
